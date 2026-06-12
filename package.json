@@ -1,0 +1,19 @@
+{
+  "name": "agentic-ride-booking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agentic AI Ride Booking App — Compare and book Uber, Ola, Rapido with Claude AI",
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:backend": "pnpm --filter backend dev",
+    "dev": "pnpm run dev:backend & pnpm run dev:web",
+    "build:web": "pnpm --filter web build",
+    "install:all": "pnpm install"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}
