@@ -24,6 +24,22 @@ This app uses an **AI Agent (RideBot)** to compare real-time prices across three
 
 ---
 
+## 📸 Screenshots
+
+### 🏠 Home Page
+![Home Page](docs/screenshots/home.png)
+
+### 📊 Price Comparison
+![Price Comparison](docs/screenshots/compare.png)
+
+### 📍 Live Ride Tracking
+![Live Tracking](docs/screenshots/tracking.png)
+
+### 🤖 RideBot AI Chat
+![AI Chat](docs/screenshots/ai_chat.png)
+
+---
+
 ## 🏗️ Architecture
 
 ```
